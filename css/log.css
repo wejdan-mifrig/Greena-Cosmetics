@@ -143,5 +143,77 @@ font-size: 20px;
 }
 
 
+/* Divider */
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0 20px;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #e3eae3;
+}
+
+.divider span {
+    color: #929c93;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+/* Social Login Buttons */
+
+.social-login {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+}
+
+.social-btn {
+    flex: 1;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    background: #ffffff;
+    border: 1px solid #e3eae3;
+    border-radius: 12px;
+
+    color: #354238;
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.social-btn img {
+    width: 19px;
+    height: 19px;
+}
+
+.social-btn i {
+    font-size: 23px;
+    color: #111111;
+}
+
+.social-btn:hover {
+    border-color: #789579;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(53, 92, 69, 0.07);
+}
+
+@media (max-width: 350px) {
+    .social-login {
+        flex-direction: column;
+    }
+}
 
 
